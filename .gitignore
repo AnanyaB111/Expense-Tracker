@@ -1,0 +1,9 @@
+# Secret Keys
+.env
+backend/.env
+
+# Backend folders
+venv/
+backend/venv/
+__pycache__/
+backend/__pycache__/
